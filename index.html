@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    
+    <script>
+
+            function create(a){
+                return document.createElement(a)
+            }
+            function apc(a){
+                return document.body.appendChild(a)
+            }
+    
+            const div = create("div")
+            apc(div)
+            const newDiv = create("div")
+            apc(newDiv)
+            const div2 = create("div")
+            apc(div2)
+            const div3 = create("div")
+            apc(div3)
+            const div4 = create("div")
+            apc(div4)
+            const div5 = create("div")
+            apc(div5)
+            const div6 = create("div")
+            apc(div6)
+            const div7 = create("div")
+            apc(div7)
+            const div8 = create("div")
+            apc(div8)
+            const div9 = create("div")
+            apc(div9)
+            const div10 = create("div")
+            apc(div10)
+            const div11 = create("div")
+            apc(div11)
+            const div12 = create("div")
+            apc(div12)
+
+            const nameLabel = create("label")
+            nameLabel.textContent = "Siapa nama anda? "
+            const inputNama = create("input")
+            inputNama.placeholder = "Masukan nama anda"
+            inputNama.setAttribute("id","inputNama")
+            const nameLabel2 = create("label")
+            nameLabel2.textContent = "Berapa umur anda?"
+            const inputUmur = create("input")
+            inputUmur.placeholder = "Masukan umur anda"
+            const genderLabel = create("label")
+            genderLabel.textContent = "Apa jenis kelamin anda?"
+            const inputGender = create("input")
+            inputGender.type = "radio"
+            const genderLabelRadio1 = create("label")
+            genderLabelRadio1.textContent = "Laki-laki"
+            const inputGender2 = create("input")
+            inputGender2.type = "radio"
+            const genderLabelRadio2 = create("label")
+            genderLabelRadio2.textContent = "Perempuan"
+            const isSmoker = create("label")
+            isSmoker.textContent = "Apakah anda perokok?"
+            const inputSmoker = create("input")
+            inputSmoker.type = "radio"
+            const smoker = create("label")
+            smoker.textContent = "Ya"
+            const inputSmoker2 = create("input")
+            inputSmoker2.type = "radio"
+            const smoker2 = create("label")
+            smoker2.textContent = "Tidak"
+            const cigList = create("label")
+            cigList.textContent = "Jika anda perokok, rokok apa yang anda pernah coba?"
+            const inputCigList1 = create("input")
+            inputCigList1.type = "checkbox"
+            const cigList1 = create("label")
+            cigList1.textContent = "Gudang Garam Filter"
+            const inputCigList2 = create("input")
+            inputCigList2.type = "checkbox"
+            const cigList2 = create("label")
+            cigList2.textContent = "Lucky Strike"
+            const inputCigList3 = create("input")
+            inputCigList3.type = "checkbox"
+            const cigList3 = create("label")
+            cigList3.textContent = "Marlboro"
+            const inputCigList4 = create("input")
+            inputCigList4.type = "checkbox"
+            const cigList4 = create("label")
+            cigList4.textContent = "Esse"
+
+            
+
+            div.append(nameLabel);
+            newDiv.appendChild(inputNama)
+            div2.appendChild(nameLabel2)
+            div3.appendChild(inputUmur)
+            div4.appendChild(genderLabel)
+            div5.appendChild(inputGender)
+            div5.appendChild(genderLabelRadio1)
+            div5.appendChild(inputGender2)
+            div5.appendChild(genderLabelRadio2)
+            div6.appendChild(isSmoker)
+            div7.appendChild(inputSmoker)
+            div7.appendChild(smoker)
+            div7.appendChild(inputSmoker2)
+            div7.appendChild(smoker2)
+            div8.appendChild(cigList)
+            div9.appendChild(inputCigList1)
+            div9.appendChild(cigList1)
+            div10.appendChild(inputCigList2)
+            div10.appendChild(cigList2)
+            div11.appendChild(inputCigList3)
+            div11.appendChild(cigList3)
+            div12.appendChild(inputCigList4)
+            div12.appendChild(cigList4)
+
+
+    </script>
+</body>
+</html>
